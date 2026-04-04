@@ -1,5 +1,5 @@
 # Embedded Systems Memory Manager
-**Developed as part of Hackrush 2026 — focusing on low-level memory management concepts**
+**Developed as part of Hackrush 2026 (IIT Gandhinagar) — focusing on low-level memory management concepts**
 
 A custom memory manager built from scratch to simulate a 64KB embedded system.
 This project demonstrates how memory allocation, fragmentation, and optimization work at a low level.
