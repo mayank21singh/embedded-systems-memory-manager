@@ -1,27 +1,23 @@
-============================================================
-MEMSIM — Level 2 Fragmentation Benchmark  (module: level2)
-============================================================
+## Level 2 Fragmentation Benchmark  (level2)
+## Benchmark Results
 
-  Strategy: first_fit
-    Alloc succeeded   : 586
-    Alloc failed (OOM): 414
-    Free calls        : 300
-    Final free bytes  : 1492
-    Largest free block: 1485
-    Free fragments    : 2
-    Fragmentation ratio: 0.0047
+| Metric              | First-Fit | Best-Fit |
+| ------------------- | --------- | -------- |
+| Alloc succeeded     | 586       | 581      |
+| Alloc failed (OOM)  | 414       | 419      |
+| Free calls          | 300       | 300      |
+| Final free bytes    | 1492      | 1526     |
+| Largest free block  | 1485      | 1526     |
+| Free fragments      | 2         | 1        |
+| Fragmentation ratio | 0.0047    | 0.0000   |
 
-  Strategy: best_fit
-    Alloc succeeded   : 581
-    Alloc failed (OOM): 419
-    Free calls        : 300
-    Final free bytes  : 1526
-    Largest free block: 1526
-    Free fragments    : 1
-    Fragmentation ratio: 0.0000
+---
 
-------------------------------------------------------------
-  Winner: best_fit  (delta = 0.0047)
+### Winner
+
+**Best-Fit (lower fragmentation ratio)**
+
+---
 
 ## Analysis
 
